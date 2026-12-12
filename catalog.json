@@ -1,0 +1,41 @@
+[
+  {
+    "aliases": [
+      "python",
+      "python programming"
+    ],
+    "modules": [
+      "Read a short Python program",
+      "Trace a loop with a partner",
+      "Write and test a small function",
+      "Review results and questions"
+    ],
+    "reading": "Facilitator notes: functions and loops"
+  },
+  {
+    "aliases": [
+      "sql",
+      "databases"
+    ],
+    "modules": [
+      "Read a small table",
+      "Build a filtered SELECT query",
+      "Group records and compare totals",
+      "Review query results"
+    ],
+    "reading": "Facilitator notes: selecting and grouping rows"
+  },
+  {
+    "aliases": [
+      "git",
+      "version control"
+    ],
+    "modules": [
+      "Inspect a local repository",
+      "Practice staging and committing",
+      "Compare changes on two branches",
+      "Explain the resulting history"
+    ],
+    "reading": "Facilitator notes: the working tree and commit history"
+  }
+]

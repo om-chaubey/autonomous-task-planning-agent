@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.workshop/
+*.sqlite3*
+.pytest_cache/
